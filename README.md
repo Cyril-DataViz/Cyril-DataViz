@@ -1,8 +1,6 @@
-**Hi, I'm Cyril Egenti 👋**
-
-Data Analyst  
-
-Excel | Power BI | SQL
+## Hi, I'm Cyril Egenti 👋**
+- Data Analyst  
+- Excel | Power BI | SQL
 
 Welcome to my GitHub profile!
 I'm a Data Analyst, passionate about transforming raw data into meaningful insights that support informed business decisions.
