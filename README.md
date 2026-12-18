@@ -29,11 +29,8 @@ I enjoy analysing datasets, identifying trends, solving business problems and cr
 - Data Storytelling.
 
 **🎯 Career Goal**
-To leverage data analytics skills to uncover valuable insights and support better business decisions.
-
+- To leverage data analytics skills to uncover valuable insights and support better business decisions.
 
 **📫 Connect With Me**
-
-LinkedIn: www.linkedin.com/in/cyril-egenti-309147a2
-
-Email: Cyril.david11@gmail.com
+- LinkedIn: www.linkedin.com/in/cyril-egenti-309147a2.
+- Email: Cyril.david11@gmail.com.
