@@ -15,19 +15,12 @@ I enjoy analysing datasets, identifying trends, solving business problems and cr
 - SQL
 
 **Data Analytics Techniques**
-
-Data Cleaning and Preparation
-
-Exploratory Data Analysis (EDA)
-
-Data Visualization
-
-Dashboard Development
-
-Data Reporting
-
-Business Intelligence
-
+- Data Cleaning and Preparation.
+-Exploratory Data Analysis (EDA).
+- Data Visualization.
+- Dashboard Development.
+- Data Reporting.
+- Business Intelligence.
 
 **Professional Skills**
 
