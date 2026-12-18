@@ -7,9 +7,9 @@ Welcome to my GitHub profile!
 I'm a Data Analyst, passionate about transforming raw data into meaningful insights that support informed business decisions.
 I enjoy analysing datasets, identifying trends, solving business problems and creating interactive dashboards.
 
-**🛠️ Technical Skills**
+## 🛠️ Technical Skills**
 
-## Data Analysis Tools**
+**Data Analysis Tools**
 - Microsoft Excel
 - Power BI
 - SQL
