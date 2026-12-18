@@ -23,18 +23,12 @@ I enjoy analysing datasets, identifying trends, solving business problems and cr
 - Business Intelligence.
 
 **Professional Skills**
-
-Analytical Thinking
-
-Problem Solving
-
-Attention to Detail
-
-Data Storytelling
-
+- Analytical Thinking.
+- Problem Solving.
+- Attention to Detail.
+- Data Storytelling.
 
 **🎯 Career Goal**
-
 To leverage data analytics skills to uncover valuable insights and support better business decisions.
 
 
